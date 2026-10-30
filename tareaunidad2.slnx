@@ -1,4 +1,8 @@
 <Solution>
+  <Project Path="ejercicios/ejercicios.csproj" Id="17686a7c-ea30-4d38-a71b-55ec0f263013" />
+  <Project Path="ejerciciosclase/unidad5.csproj" Id="d1c87fa1-063c-411f-bc84-53d4eb8e3b1d" />
+  <Project Path="ejersicio2/ejersicio2.csproj" Id="0fcbfff2-94fb-43b2-bc87-ddc7fec0a3f9" />
+  <Project Path="ejersico3/ejersico3.csproj" Id="b1f5c362-a48d-4003-b86e-63ef9817876f" />
   <Project Path="Examenen/Examenen.csproj" Id="d89acad8-8730-4cae-9a66-48a25b40fa12" />
   <Project Path="unidad 3/unidad 3.csproj" Id="59ed660f-d1f0-4a97-b9b8-445ac2071f3a" />
   <Project Path="unidad4.POO/unidad4.POO.csproj" Id="71057a4f-bb97-401a-b36e-9cc3166ae124" />
