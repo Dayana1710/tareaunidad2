@@ -1,4 +1,8 @@
 <Solution>
+  <Folder Name="/Unidad6/">
+    <File Path="../../../../OneDrive/Desktop/trabajosprogra2/trabajosprogra2/Diagrama tienda.drawio.png" />
+    <File Path="../../../../OneDrive/Desktop/trabajosprogra2/trabajosprogra2/tienda.sql" />
+  </Folder>
   <Project Path="ejercicios/ejercicios.csproj" Id="17686a7c-ea30-4d38-a71b-55ec0f263013" />
   <Project Path="ejerciciosclase/unidad5.csproj" Id="d1c87fa1-063c-411f-bc84-53d4eb8e3b1d" />
   <Project Path="ejersicio2/ejersicio2.csproj" Id="0fcbfff2-94fb-43b2-bc87-ddc7fec0a3f9" />
