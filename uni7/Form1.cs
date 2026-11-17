@@ -81,7 +81,7 @@ namespace uni7
 
         private void btnclientes_Click(object sender, EventArgs e)
         {
-          
+
             Conexion conexionBD = new Conexion();
             try
             {
@@ -107,4 +107,4 @@ namespace uni7
             }
         }
     }
-    }
+}
