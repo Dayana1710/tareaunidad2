@@ -8,7 +8,9 @@
   <Project Path="ejersicio2/ejersicio2.csproj" Id="0fcbfff2-94fb-43b2-bc87-ddc7fec0a3f9" />
   <Project Path="ejersico3/ejersico3.csproj" Id="b1f5c362-a48d-4003-b86e-63ef9817876f" />
   <Project Path="Examenen/Examenen.csproj" Id="d89acad8-8730-4cae-9a66-48a25b40fa12" />
+  <Project Path="uni7/uni7.csproj" Id="88e643f8-ba21-4373-85c3-03e4f71f5b05" />
   <Project Path="unidad 3/unidad 3.csproj" Id="59ed660f-d1f0-4a97-b9b8-445ac2071f3a" />
   <Project Path="unidad4.POO/unidad4.POO.csproj" Id="71057a4f-bb97-401a-b36e-9cc3166ae124" />
+  <Project Path="unidad7_BD/unidad7_BD.csproj" Id="e9547052-e70f-41c2-9e23-50cc365d9a0f" />
   <Project Path="WindowsFormsApp1/tarea de la unidad 2.csproj" Id="5edd51f6-278e-4bb2-a67e-08b9c627e1a7" />
 </Solution>
