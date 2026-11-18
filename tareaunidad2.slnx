@@ -3,10 +3,14 @@
     <File Path="../../../../OneDrive/Desktop/trabajosprogra2/trabajosprogra2/Diagrama tienda.drawio.png" />
     <File Path="../../../../OneDrive/Desktop/trabajosprogra2/trabajosprogra2/tienda.sql" />
   </Folder>
+  <Project Path="codigomysql/codigomysql.csproj" Id="5c062b35-8fb0-4f48-9e9a-1a7c75c7920b" />
   <Project Path="ejercicios/ejercicios.csproj" Id="17686a7c-ea30-4d38-a71b-55ec0f263013" />
   <Project Path="ejerciciosclase/unidad5.csproj" Id="d1c87fa1-063c-411f-bc84-53d4eb8e3b1d" />
   <Project Path="ejersicio2/ejersicio2.csproj" Id="0fcbfff2-94fb-43b2-bc87-ddc7fec0a3f9" />
   <Project Path="ejersico3/ejersico3.csproj" Id="b1f5c362-a48d-4003-b86e-63ef9817876f" />
+  <Project Path="exa2/exa2.csproj" Id="76608dca-c1d6-4b71-84d5-1d635c645622" />
+  <Project Path="examen2/examen2.csproj" Id="7d2a83df-7ec5-4269-bb00-3c058efd4546" />
+  <Project Path="EXAMENCLASES2/EXAMENCLASES2.csproj" Id="88e45ef0-ce1a-425d-ae34-9740b53dc72a" />
   <Project Path="Examenen/Examenen.csproj" Id="d89acad8-8730-4cae-9a66-48a25b40fa12" />
   <Project Path="uni7/uni7.csproj" Id="88e643f8-ba21-4373-85c3-03e4f71f5b05" />
   <Project Path="unidad 3/unidad 3.csproj" Id="59ed660f-d1f0-4a97-b9b8-445ac2071f3a" />

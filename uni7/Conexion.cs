@@ -1,6 +1,6 @@
 ﻿using MySql.Data.MySqlClient;
 
-namespace Unidad7_BD
+namespace examen2
 {
     internal class Conexion
     {
